@@ -1,0 +1,1 @@
+This artifact accompanies our submission and includes all core components required to reproduce the results described in the paper. It covers protocol simulation, embedded implementation, and smart contract integration.
